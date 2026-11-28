@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "framework": "gci-practical-guide-action-title",
+    "slide_count": 15,
+    "slide_size": {
+      "width": 13.333,
+      "height": 7.5
+    },
+    "layout_policy": {
+      "safe_margin": 0.5,
+      "content_bottom": 6.72,
+      "footer_top": 6.88,
+      "minimum_gap": 0.12
+    },
+    "accessibility": {
+      "language": "en-US",
+      "presentation_title": "Cutting High-Value Wireless Churn: A Profit-Driven Retention Pilot for Company A"
+    },
+    "design_context": {
+      "profile_id": "ocean-depths-modern-minimalist-v2",
+      "source": "theme-factory/ocean-depths.md + modern-minimalist.md + Sample1/Sample2 layout signals",
+      "license": "Apache-2.0",
+      "font_family": "DejaVu Sans"
+    }
+  },
+  "ghost_deck_titles": [
+    {
+      "slide": 1,
+      "title": "Cutting High-Value Wireless Churn: A Profit-Driven Retention Pilot for Company A"
+    },
+    {
+      "slide": 2,
+      "title": "Targeting 2,000 high-value customers/month delivers +$108k\u2013$269k/yr net profit with a 90-day pilot."
+    },
+    {
+      "slide": 3,
+      "title": "U.S. mobile penetration hit 98% and 603M connections\u2014forcing carriers to defend subscribers, not chase volume."
+    },
+    {
+      "slide": 4,
+      "title": "Market and base-rate context turns a 50/50 sample into a $15.10M/yr churn problem with a testable KPI."
+    },
+    {
+      "slide": 5,
+      "title": "Data audit flags 49.6% oversampling, 133 bad handset dates, and a 2.3x churn cliff at Month 11 (65.1% vs 28.8%)."
+    },
+    {
+      "slide": 6,
+      "title": "Top 30% bring 54.2% of revenue while churn stays flat (~1.8%)\u2014pointing to four testable pain points."
+    },
+    {
+      "slide": 7,
+      "title": "Objective \u2192 task \u2192 target: predict 31\u201360 day churn per active customer using pre-cutoff data to rank offers."
+    },
+    {
+      "slide": 8,
+      "title": "Ten domain features capture cliffs, usage drops, and bill shock\u2014and standardization lifts logistic AUC +4.2 pts."
+    },
+    {
+      "slide": 9,
+      "title": "XGBoost achieves 70.1% 5-fold ROC-AUC (+20.1 pts over baseline) while accuracy alone fails at 1.8% churn."
+    },
+    {
+      "slide": 10,
+      "title": "The highest predicted risk quintile churns 8.6x as often as the lowest (4.03% vs 0.47%/mo)."
+    },
+    {
+      "slide": 11,
+      "title": "Flagging Top 2,000/mo earns +$108k/yr (12m) to +$269k/yr (18m) net, breaking even at 10.9%\u201316.4%."
+    },
+    {
+      "slide": 12,
+      "title": "Three bounded $25 offer tracks turn scores into Monday actions\u2014while pure-risk lists lose $15k/yr."
+    },
+    {
+      "slide": 13,
+      "title": "The biggest risk is paying renewal credits to 1,896 loyal customers/month who would stay anyway."
+    },
+    {
+      "slide": 14,
+      "title": "A 4-month pilot with named owners, an 80/20 holdout, and a 16.4% pass/fail gate de-risks rollout."
+    },
+    {
+      "slide": 15,
+      "title": "References: Internal subscriber data, four external market reports, and three peer-reviewed studies."
+    }
+  ]
+}

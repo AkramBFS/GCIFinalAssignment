@@ -1,0 +1,14 @@
+﻿# Office / LibreOffice lock and temp files
+.~lock.*
+~$*.pptx
+~$*.docx
+~$*.xlsx
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
